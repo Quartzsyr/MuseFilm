@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "Quartzsyr/MuseFilm",
-  "updatedAt": "2026-11-29T17:56:52.627Z",
+  "updatedAt": "2026-11-30T00:25:19.300Z",
   "releases": [
     {
       "id": 446718070,
@@ -637,7 +637,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.31/release-4.7.31.json",
           "size": 5065,
           "digest": "sha256:e60cf232a1578c68b3d22fe33aae1c4e410541c30272255edda92b531f284ac1",
-          "download_count": 1
+          "download_count": 2
         },
         {
           "name": "SHA256SUMS-4.7.31.txt",
@@ -775,7 +775,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.29/release-4.7.29.json",
           "size": 4789,
           "digest": "sha256:a1c24b8e2e88351d4d01977bbc44165d97a795d05a77a2504bdea35b0d133d91",
-          "download_count": 1
+          "download_count": 2
         },
         {
           "name": "SHA256SUMS-4.7.29.txt",
