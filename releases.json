@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "Quartzsyr/MuseFilm",
-  "updatedAt": "2026-12-01T16:13:49.210Z",
+  "updatedAt": "2026-12-02T13:57:21.181Z",
   "releases": [
     {
       "id": 446718070,
@@ -28,7 +28,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC5.6.1/MuseFilm-Paid-5.6.1-build121-universal.dmg",
           "size": 573282723,
           "digest": "sha256:1ca02713515de23cf4df593f8f1e501ca349bfe54b2d44e85af77e4ee3dfa453",
-          "download_count": 2
+          "download_count": 3
         },
         {
           "name": "MuseFilm-Paid-5.6.1-build121-universal.zip",
@@ -990,7 +990,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.26/SHA256SUMS-4.7.26.txt",
           "size": 616,
           "digest": "sha256:db30d384296411be9b9bd13c9e4fb7305b9749b438eb10bbad6cd0d918d32f12",
-          "download_count": 1
+          "download_count": 2
         },
         {
           "name": "WINDOWS-PLATFORM-CONTRACT.md",
