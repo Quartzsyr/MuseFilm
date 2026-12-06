@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "Quartzsyr/MuseFilm",
-  "updatedAt": "2026-12-06T17:14:09.976Z",
+  "updatedAt": "2026-12-06T23:25:32.469Z",
   "releases": [
     {
       "id": 446718070,
@@ -332,7 +332,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC5.0.0/MuseFilm-Paid-5.0.0-build104-universal.zip",
           "size": 116086122,
           "digest": "sha256:5af81b66ae1664914ad66835cae5c1748032bbaa064edbbe675c7a522bee81f0",
-          "download_count": 3
+          "download_count": 4
         },
         {
           "name": "SHA256SUMS-5.0.0.txt",
