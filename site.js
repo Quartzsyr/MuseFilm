@@ -116,7 +116,6 @@ const TRANSLATIONS = {
     "platform.hero": "近期新功能仅限 macOS · Windows 版本说明 ↗",
     "platform.jumpMac": "macOS · 正式版与会员版",
     "platform.jumpWindows": "Windows · Beta",
-    "platform.paidMac": "下载最新 macOS 会员版 DMG ↗",
     "platform.winDownload": "当前提供 Windows Beta；上述 macOS 新功能尚未同步。",
     "platform.readNote": "阅读 Windows 版本说明 ↗",
     "platform.macDownload": "macOS 会员版包含近期新功能，具体权益以应用内说明为准.",
@@ -247,7 +246,7 @@ const TRANSLATIONS = {
     "lightTable.empty": "观片台是空的，请导入照片或恢复例图。",
     "download.overline": "下载 MuseFilm",
     "download.title": "从一卷开始。",
-    "download.body": "安装包由 GitHub Releases 托管，下载次数来自真实资产记录。",
+    "download.body": "macOS 会员版由 MuseFilm 提供。Windows Beta 和历史版本可在 GitHub Releases 下载，下载统计来自 GitHub。",
     "download.total": "已验证下载总数",
     "download.dialogTitle": "为下一卷，留个回音。",
     "download.dialogClose": "关闭下载弹窗",
@@ -265,17 +264,19 @@ const TRANSLATIONS = {
     "download.emailRequired": "请填写邮箱，或选择「跳过，直接下载」。",
     "download.direct": "也可直接前往 GitHub Releases 下载。",
     "download.winReq": "Windows 10 / 11 · 278 MB",
-    "download.macReq": "原生 SwiftUI · build 2 · 5.3 MB",
     "download.count": "次下载",
     "download.windows": "下载 Windows 版",
-    "download.mac": "下载 macOS 版",
+    "download.mac": "下载 macOS 会员版 DMG",
     "download.releaseNotes": "版本说明 ↗",
     "download.published": "发布",
     "download.checksum": "SHA-256",
     "download.copy": "复制",
     "download.copied": "已复制",
-    "download.notesOverline": "最新版本",
-    "download.notesFallback": "正在从 GitHub 获取最新更新说明。",
+    "download.notesOverline": "macOS 最新版本",
+    "download.githubCount": "次 GitHub 历史下载",
+    "download.mac570Gallery": "新增展墙，可按实际尺寸排版，导出挂装尺寸表、网页展览和 Mac 壁纸。",
+    "download.mac570Desktop": "摆放桌面加入更大的观片台、观片镜、HDR 与四种桌面材质，支持保存静态壁纸。",
+    "download.mac570IOS": "MuseFilm iOS 版已经开发完成，App Store 上架计划将参考使用反馈。",
     "download.fullNotes": "查看完整版本说明 ↗",
     "download.historyOverline": "版本历史",
     "download.historyTitle": "展开查看全部版本",
@@ -290,7 +291,6 @@ const TRANSLATIONS = {
     "download.viewRelease": "查看版本说明 ↗",
     "download.noReleaseNotes": "此版本没有填写更新说明。",
     "download.noInstaller": "暂无安装包",
-    "download.viewMacRelease": "查看 macOS 版本",
     "footer.slogan": "献给仍在拍胶片的人。",
     "privacy.link": "隐私条款",
     "privacy.title": "隐私条款",
@@ -443,7 +443,6 @@ const TRANSLATIONS = {
     "platform.hero": "New features are macOS only · Read the Windows note ↗",
     "platform.jumpMac": "macOS · Standard and membership",
     "platform.jumpWindows": "Windows · Beta",
-    "platform.paidMac": "Download latest macOS membership DMG ↗",
     "platform.winDownload": "Windows Beta is available. The macOS features above are not included yet.",
     "platform.readNote": "Read the Windows version note ↗",
     "platform.macDownload": "The macOS membership edition includes recent features; access depends on the entitlement shown in the app.",
@@ -574,7 +573,7 @@ const TRANSLATIONS = {
     "lightTable.empty": "The light table is empty. Import photographs or restore the examples.",
     "download.overline": "Download MuseFilm",
     "download.title": "Start with one roll.",
-    "download.body": "Installers are hosted on GitHub Releases, with counts taken from the real release assets.",
+    "download.body": "The macOS Member Edition is hosted by MuseFilm. Windows Beta, historical releases, and download counts come from GitHub Releases.",
     "download.total": "Total verified downloads",
     "download.dialogTitle": "Leave a little light behind.",
     "download.dialogClose": "Close download dialog",
@@ -592,17 +591,19 @@ const TRANSLATIONS = {
     "download.emailRequired": "Enter your email or choose “Skip and download”.",
     "download.direct": "You can also download directly from GitHub Releases.",
     "download.winReq": "Windows 10 / 11 · 278 MB",
-    "download.macReq": "Native SwiftUI · build 2 · 5.3 MB",
     "download.count": "downloads",
     "download.windows": "Download for Windows",
-    "download.mac": "Download for macOS",
+    "download.mac": "Download macOS Member DMG",
     "download.releaseNotes": "Release notes ↗",
     "download.published": "Published",
     "download.checksum": "SHA-256",
     "download.copy": "Copy",
     "download.copied": "Copied",
-    "download.notesOverline": "Latest release",
-    "download.notesFallback": "Loading the latest release notes from GitHub.",
+    "download.notesOverline": "Latest macOS release",
+    "download.githubCount": "historical GitHub downloads",
+    "download.mac570Gallery": "Arrange a wall to scale and export a hanging plan, a web exhibition, or a Mac wallpaper.",
+    "download.mac570Desktop": "A larger light table, a loupe, HDR, and four desk finishes are available, with static wallpaper export.",
+    "download.mac570IOS": "MuseFilm for iOS has been built. App Store plans will be informed by user feedback.",
     "download.fullNotes": "View full release notes ↗",
     "download.historyOverline": "Version history",
     "download.historyTitle": "Expand all releases",
@@ -617,7 +618,6 @@ const TRANSLATIONS = {
     "download.viewRelease": "View release notes ↗",
     "download.noReleaseNotes": "No release notes were provided for this version.",
     "download.noInstaller": "No installer attached",
-    "download.viewMacRelease": "View macOS release",
     "footer.slogan": "Made for people who still shoot film.",
     "privacy.link": "Privacy",
     "privacy.title": "Privacy terms",
@@ -1657,6 +1657,9 @@ let lastCountsSynced = false;
 let downloadOpened = false;
 let lastReleaseData = null;
 let releaseSnapshotLoaded = false;
+const PAID_MAC_DOWNLOAD = "https://membership.musefilm.top/updates/macos/latest.dmg";
+const PAID_MAC_METADATA = "https://membership.musefilm.top/updates/macos/website.json";
+let paidMacRelease = null;
 
 function detectDownloadPlatform() {
   const userAgent = String(navigator.userAgent || "").toLowerCase();
@@ -1688,16 +1691,16 @@ refreshPlatformDownload = () => {
   }
 
   const platform = detectedDownloadPlatform;
-  const info = lastReleaseData?.platforms?.[platform];
+  const info = platform === "mac" ? null : lastReleaseData?.platforms?.[platform];
   const fallback = document.querySelector(`.download-trigger[data-platform="${platform}"]:not([data-platform-download])`);
   const assetUrl = info?.asset?.browser_download_url;
   const releaseUrl = info?.release?.html_url;
   link.dataset.platform = platform;
   link.target = "_blank";
-  link.href = assetUrl || releaseUrl || fallback?.href || RELEASES_URL;
+  link.href = platform === "mac" ? PAID_MAC_DOWNLOAD : assetUrl || releaseUrl || fallback?.href || RELEASES_URL;
   link.classList.toggle("is-release-only", Boolean(info && !assetUrl));
   if (label) label.textContent = translate(platform === "mac" ? "hero.downloadMac" : "hero.downloadWindows");
-  if (icon) icon.textContent = assetUrl || (!info && fallback?.href?.includes("/download/")) ? "↓" : "↗";
+  if (icon) icon.textContent = platform === "mac" || assetUrl || (!info && fallback?.href?.includes("/download/")) ? "↓" : "↗";
 };
 
 function formatBytes(value) {
@@ -1709,10 +1712,10 @@ function formatBytes(value) {
   return `${amount >= 100 || exponent === 0 ? amount.toFixed(0) : amount.toFixed(1)} ${units[exponent]}`;
 }
 
-function formatReleaseDate(value) {
+function formatReleaseDate(value, timeZone) {
   if (!value) return "—";
   return new Intl.DateTimeFormat(currentLanguage === "en" ? "en-US" : "zh-CN", {
-    year: "numeric", month: currentLanguage === "en" ? "short" : "numeric", day: "numeric",
+    year: "numeric", month: currentLanguage === "en" ? "short" : "numeric", day: "numeric", timeZone,
   }).format(new Date(value));
 }
 
@@ -1815,7 +1818,7 @@ function renderReleaseNotes(release) {
   body.replaceChildren();
   if (!lines.length) {
     const fallback = document.createElement("p");
-    fallback.textContent = currentLanguage === "en" ? "This release is ready to download. Full details are available on GitHub." : "此版本已经可以下载，完整说明可前往 GitHub 查看。";
+    fallback.textContent = currentLanguage === "en" ? "This release is ready to download." : "此版本已经可以下载。";
     body.append(fallback);
     return;
   }
@@ -1930,13 +1933,12 @@ function renderReleaseData(data) {
   if (!data) return;
   lastReleaseData = data;
   Object.entries(data.platforms).forEach(([platform, info]) => {
-    if (!info) return;
+    if (!info || platform !== "windows") return;
     document.querySelectorAll(`[data-release-name="${platform}"]`).forEach((element) => {
-      element.textContent = platform === "mac" && info.release?.tag_name ? info.release.tag_name : cleanReleaseTitle(info.release);
+      element.textContent = cleanReleaseTitle(info.release);
     });
     document.querySelectorAll(`[data-release-details="${platform}"]`).forEach((element) => {
-      const system = platform === "windows" ? "Windows 10 / 11" : (currentLanguage === "en" ? "Native macOS" : "原生 macOS");
-      element.textContent = `${system} · ${info.asset ? formatBytes(info.asset.size) : translate("download.noInstaller")}`;
+      element.textContent = `Windows 10 / 11 · ${info.asset ? formatBytes(info.asset.size) : translate("download.noInstaller")}`;
       element.removeAttribute("data-i18n");
     });
     document.querySelectorAll(`[data-release-date="${platform}"]`).forEach((element) => { element.textContent = formatReleaseDate(info.release?.published_at || info.release?.created_at); });
@@ -1951,19 +1953,74 @@ function renderReleaseData(data) {
       if (info.asset?.browser_download_url) link.href = info.asset.browser_download_url;
       else if (info.release?.html_url) link.href = info.release.html_url;
       if (label) {
-        label.textContent = translate(!info.asset && platform === "mac" ? "download.viewMacRelease" : `download.${platform}`);
+        label.textContent = translate("download.windows");
         label.removeAttribute("data-i18n");
       }
       if (icon) icon.textContent = info.asset ? "↓" : "↗";
       link.classList.toggle("is-release-only", !info.asset);
     });
   });
-  renderReleaseNotes(data.latestRelease);
   renderReleaseHistory(data.releases);
   refreshPlatformDownload();
 }
 
-refreshReleaseLanguage = () => renderReleaseData(lastReleaseData);
+function renderPaidMacRelease() {
+  const card = document.querySelector('[data-release-card="mac"]');
+  if (!card) return;
+  const shippedBuild = Number(card.dataset.currentMacBuild);
+  const release = paidMacRelease;
+  const shipped = !release || release.build === shippedBuild;
+  const date = shipped ? card.dataset.currentMacPublished : release.publishedAt;
+  const formattedDate = formatReleaseDate(date, "Asia/Shanghai");
+  const cardDate = card.querySelector("[data-release-date]");
+  const notesDate = document.querySelector("[data-release-notes-date]");
+  if (cardDate) cardDate.textContent = formattedDate;
+  if (notesDate) notesDate.textContent = formattedDate;
+  if (!release) return;
+
+  const title = `MuseFilm ${release.version}`;
+  card.querySelector("[data-release-name]").textContent = title;
+  card.querySelector("[data-release-details]").textContent = `macOS 14+ · Build ${release.build} · ${formatBytes(release.length)}`;
+  const digest = card.querySelector("[data-release-digest]");
+  digest.textContent = release.sha256;
+  digest.title = release.sha256;
+  if (shipped) return;
+
+  const notesUrl = `/app/releases/${release.version}/`;
+  card.querySelector("[data-current-mac-notes]").href = notesUrl;
+  renderReleaseNotes({ name: title, body: release.notes, html_url: notesUrl });
+  if (notesDate) {
+    notesDate.textContent = formattedDate;
+    notesDate.dateTime = new Date(date).toISOString();
+  }
+}
+
+async function syncPaidMacRelease() {
+  const controller = new AbortController();
+  const timeout = window.setTimeout(() => controller.abort(), 6000);
+  try {
+    const response = await fetch(PAID_MAC_METADATA, { cache: "no-cache", signal: controller.signal });
+    if (!response.ok) return;
+    const release = await response.json();
+    const build = Number(release.build);
+    const shippedBuild = Number(document.querySelector('[data-release-card="mac"]')?.dataset.currentMacBuild || 0);
+    if (!/^\d+(?:\.\d+){1,3}$/.test(release.version) ||
+        !Number.isSafeInteger(build) || build < shippedBuild ||
+        !Number.isSafeInteger(release.length) || release.length <= 0 ||
+        !/^[a-f\d]{64}$/i.test(release.sha256) || !Number.isFinite(Date.parse(release.publishedAt))) return;
+    paidMacRelease = { ...release, build };
+    renderPaidMacRelease();
+  } catch {
+    // The homepage includes complete release information when the feed is unavailable.
+  } finally {
+    window.clearTimeout(timeout);
+  }
+}
+
+refreshReleaseLanguage = () => {
+  renderReleaseData(lastReleaseData);
+  renderPaidMacRelease();
+};
 
 function renderCounts(counts, synced) {
   lastCounts = counts;
@@ -1997,9 +2054,7 @@ function applyReleaseDownloads(releases, synced) {
   renderReleaseData({
     platforms: {
       windows: latestPlatformRelease(releases, "windows"),
-      mac: latestPlatformRelease(releases, "mac"),
     },
-    latestRelease: releases[0],
     releases,
   });
 }
@@ -2030,8 +2085,6 @@ async function syncDownloadCounts() {
   } catch {
     renderCounts(lastCounts, false);
     if (releaseSnapshotLoaded) return;
-    const notesBody = document.querySelector("[data-release-notes-body]");
-    if (notesBody) notesBody.textContent = currentLanguage === "en" ? "GitHub is temporarily unavailable. Open Releases for the latest details." : "GitHub 暂时不可用，可前往 Releases 查看最新说明。";
     const history = document.querySelector("[data-release-history-list]");
     if (history) history.textContent = translate("download.historyUnavailable");
   } finally {
@@ -2419,6 +2472,8 @@ document.querySelectorAll("[data-year]").forEach((element) => {
 
 applyLanguage("zh");
 renderCounts(FALLBACK_COUNTS, false);
+renderPaidMacRelease();
+syncPaidMacRelease();
 syncDownloadCounts();
 void recordAnonymousVisit().then(syncVisitorCount);
 
