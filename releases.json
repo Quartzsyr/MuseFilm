@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "Quartzsyr/MuseFilm",
-  "updatedAt": "2026-12-06T00:12:20.956Z",
+  "updatedAt": "2026-12-06T07:45:07.912Z",
   "releases": [
     {
       "id": 446718070,
@@ -1404,7 +1404,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.19/SHA256SUMS-4.7.19.txt",
           "size": 616,
           "digest": "sha256:57310660b2bd4fea1dd2f3da9195e1979e12cbf5cb70c033d5e75dd1674eae7f",
-          "download_count": 1
+          "download_count": 2
         },
         {
           "name": "WINDOWS-PLATFORM-CONTRACT.md",
