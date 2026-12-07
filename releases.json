@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "Quartzsyr/MuseFilm",
-  "updatedAt": "2026-12-06T23:25:32.469Z",
+  "updatedAt": "2026-12-07T08:28:54.947Z",
   "releases": [
     {
       "id": 446718070,
@@ -324,7 +324,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC5.0.0/MuseFilm-Paid-5.0.0-build104-universal.dmg",
           "size": 116715520,
           "digest": "sha256:ed88cb59fb7f67e643368b16a6cf5f8547c339b25e020d345a39206dd6491b70",
-          "download_count": 3
+          "download_count": 4
         },
         {
           "name": "MuseFilm-Paid-5.0.0-build104-universal.zip",
