@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "Quartzsyr/MuseFilm",
-  "updatedAt": "2026-12-31T02:49:00.143Z",
+  "updatedAt": "2026-12-31T11:12:43.853Z",
   "releases": [
     {
       "id": 446718070,
@@ -20,7 +20,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC5.6.1/SHA256SUMS-5.6.1-build121.txt",
           "size": 327,
           "digest": "sha256:844fcb1e4ccbca9b33437866cf4d5ae886bc115a5ebfbe58cad10b373b39b0e5",
-          "download_count": 3
+          "download_count": 5
         },
         {
           "name": "MuseFilm-Paid-5.6.1-build121-from118.delta",
@@ -81,7 +81,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC5.5.0/SHA256SUMS-5.5.0.txt",
           "size": 218,
           "digest": "sha256:85bedf3040acfa8a04392f17c3e9f53a1ae3cfe3ac69d1aa257ce11460f3bb2d",
-          "download_count": 2
+          "download_count": 4
         }
       ]
     },
@@ -102,7 +102,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC5.4.1/SHA256SUMS-5.4.1.txt",
           "size": 218,
           "digest": "sha256:fd060619a99fc9ca2c373d027ca58c9fe84abac1ee641ea5aef98b998fa1bef4",
-          "download_count": 2
+          "download_count": 3
         },
         {
           "name": "MuseFilm-Paid-5.4.1-build117-universal.dmg",
@@ -147,7 +147,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC5.4.0/SHA256SUMS-5.4.0.txt",
           "size": 218,
           "digest": "sha256:0131c4a77b1e3dfa220c338134e44d8119904a2f570cf6d343c0b31aaae99e80",
-          "download_count": 2
+          "download_count": 4
         },
         {
           "name": "MuseFilm-Paid-5.4.0-build116-universal.zip",
@@ -184,7 +184,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC5.3.1/SHA256SUMS-5.3.1.txt",
           "size": 218,
           "digest": "sha256:071170c8c15cf3c738e261f7f598b8eb0e0e3969b600eae3bf8404191cae8d10",
-          "download_count": 2
+          "download_count": 4
         },
         {
           "name": "MuseFilm-Paid-5.3.1-build113-universal.dmg",
@@ -221,7 +221,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC5.2.3/SHA256SUMS-5.2.3.txt",
           "size": 218,
           "digest": "sha256:3a7bb7fc08a7a15bd769bb72b08e43bddd6535d455173fc229010226715df2e6",
-          "download_count": 2
+          "download_count": 4
         },
         {
           "name": "MuseFilm-Paid-5.2.3-build111-universal.dmg",
@@ -250,7 +250,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC5.2.0/SHA256SUMS-5.2.0.txt",
           "size": 218,
           "digest": "sha256:8408414007b72e462df0eaf8ba07e4cf21c482d5c1a36d5a129a41d1c8c3d530",
-          "download_count": 2
+          "download_count": 3
         },
         {
           "name": "MuseFilm-Paid-5.2.0-build108-universal.zip",
@@ -340,7 +340,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC5.0.0/SHA256SUMS-5.0.0.txt",
           "size": 218,
           "digest": "sha256:b36394d83caaed15d86e12800ca639aa4f984ddbf0d6de447d6e9cbb47d04741",
-          "download_count": 3
+          "download_count": 4
         }
       ]
     },
@@ -377,7 +377,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.36/SHA256SUMS-4.7.36.txt",
           "size": 220,
           "digest": "sha256:d29db80ef4779fffe7a467fdfbe6d947f3e5c2a38220325685276e70f5dbc317",
-          "download_count": 2
+          "download_count": 4
         }
       ]
     },
@@ -438,7 +438,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.34/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 7235,
           "digest": "sha256:eb1a4e0a9b5bd4c5de13336a028d072dbebecbfc228a8be578dfc74ecf4f10e3",
-          "download_count": 2
+          "download_count": 4
         },
         {
           "name": "SHA256SUMS-4.7.34.txt",
@@ -446,7 +446,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.34/SHA256SUMS-4.7.34.txt",
           "size": 618,
           "digest": "sha256:c9f69d7a0aae144cfb699ededc68ba2af51fbaa67be39bcaa047e9d7f58f144a",
-          "download_count": 3
+          "download_count": 5
         }
       ]
     },
@@ -507,7 +507,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.33/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 7235,
           "digest": "sha256:eb1a4e0a9b5bd4c5de13336a028d072dbebecbfc228a8be578dfc74ecf4f10e3",
-          "download_count": 1
+          "download_count": 3
         },
         {
           "name": "SHA256SUMS-4.7.33.txt",
@@ -576,7 +576,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.32/SHA256SUMS-4.7.32.txt",
           "size": 616,
           "digest": "sha256:cd8909c687169603cdff04e8d5511ee4f2bd5d3d1321dd26e71faf8102501f70",
-          "download_count": 2
+          "download_count": 3
         },
         {
           "name": "WINDOWS-PLATFORM-CONTRACT.md",
@@ -714,7 +714,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.30/SHA256SUMS-4.7.30.txt",
           "size": 616,
           "digest": "sha256:3801006fa90187f4af3dbd69111fce51b85392892ffb519e3bf6500814ca0cbc",
-          "download_count": 2
+          "download_count": 3
         },
         {
           "name": "WINDOWS-PLATFORM-CONTRACT.md",
@@ -722,7 +722,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.30/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 7235,
           "digest": "sha256:eb1a4e0a9b5bd4c5de13336a028d072dbebecbfc228a8be578dfc74ecf4f10e3",
-          "download_count": 2
+          "download_count": 3
         }
       ]
     },
@@ -783,7 +783,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.29/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 7235,
           "digest": "sha256:eb1a4e0a9b5bd4c5de13336a028d072dbebecbfc228a8be578dfc74ecf4f10e3",
-          "download_count": 1
+          "download_count": 3
         },
         {
           "name": "SHA256SUMS-4.7.29.txt",
@@ -791,7 +791,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.29/SHA256SUMS-4.7.29.txt",
           "size": 616,
           "digest": "sha256:5a62ecd335574915fba063255fc875af0c06be3bdc4534f4b6a1fc3474079d46",
-          "download_count": 2
+          "download_count": 4
         }
       ]
     },
@@ -921,7 +921,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.27/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 7235,
           "digest": "sha256:eb1a4e0a9b5bd4c5de13336a028d072dbebecbfc228a8be578dfc74ecf4f10e3",
-          "download_count": 1
+          "download_count": 3
         },
         {
           "name": "SHA256SUMS-4.7.27.txt",
@@ -929,7 +929,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.27/SHA256SUMS-4.7.27.txt",
           "size": 616,
           "digest": "sha256:4e4f8635444b8d0a11507e70b7d21e5db0dead5ec9d7ebb9ef7591e86dd21597",
-          "download_count": 2
+          "download_count": 3
         }
       ]
     },
@@ -1059,7 +1059,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.25/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 7235,
           "digest": "sha256:eb1a4e0a9b5bd4c5de13336a028d072dbebecbfc228a8be578dfc74ecf4f10e3",
-          "download_count": 2
+          "download_count": 4
         },
         {
           "name": "SHA256SUMS-4.7.25.txt",
@@ -1067,7 +1067,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.25/SHA256SUMS-4.7.25.txt",
           "size": 616,
           "digest": "sha256:091652f1d9d65c08294c9ac94b3febe8960cd023aafdc838cc5e4a6a3aea2283",
-          "download_count": 3
+          "download_count": 4
         }
       ]
     },
@@ -1205,7 +1205,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.23/SHA256SUMS-4.7.23.txt",
           "size": 616,
           "digest": "sha256:508a73c1a4c8a2a1fd7cf0a1a3f2bd0f2a3f2defa7c6022ceda3fbaac7b81bfc",
-          "download_count": 2
+          "download_count": 4
         }
       ]
     },
@@ -1266,7 +1266,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.21/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 3110,
           "digest": "sha256:29fa5e46d647aae1175fffc4949c20a50ce27de98f1dc30ab4337d0a5a3460b4",
-          "download_count": 1
+          "download_count": 3
         },
         {
           "name": "SHA256SUMS-4.7.21.txt",
@@ -1274,7 +1274,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.21/SHA256SUMS-4.7.21.txt",
           "size": 616,
           "digest": "sha256:bce2164ce40718e921af5a07703faf7293112104fde72109f63138241e870201",
-          "download_count": 2
+          "download_count": 4
         }
       ]
     },
@@ -1335,7 +1335,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.20/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 3110,
           "digest": "sha256:29fa5e46d647aae1175fffc4949c20a50ce27de98f1dc30ab4337d0a5a3460b4",
-          "download_count": 1
+          "download_count": 2
         },
         {
           "name": "SHA256SUMS-4.7.20.txt",
@@ -1343,7 +1343,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.20/SHA256SUMS-4.7.20.txt",
           "size": 616,
           "digest": "sha256:bbf7d3a399dac2abd0241b36c5b91b4445ab26c785ecbbb90c23efd4dabc2e49",
-          "download_count": 2
+          "download_count": 4
         }
       ]
     },
@@ -1380,7 +1380,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.19/SHA256SUMS-4.7.19.txt",
           "size": 616,
           "digest": "sha256:57310660b2bd4fea1dd2f3da9195e1979e12cbf5cb70c033d5e75dd1674eae7f",
-          "download_count": 2
+          "download_count": 4
         },
         {
           "name": "release-4.7.19.json",
@@ -1412,7 +1412,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.19/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 3110,
           "digest": "sha256:29fa5e46d647aae1175fffc4949c20a50ce27de98f1dc30ab4337d0a5a3460b4",
-          "download_count": 1
+          "download_count": 3
         }
       ]
     },
@@ -1481,7 +1481,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.18/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 3110,
           "digest": "sha256:29fa5e46d647aae1175fffc4949c20a50ce27de98f1dc30ab4337d0a5a3460b4",
-          "download_count": 1
+          "download_count": 3
         }
       ]
     },
@@ -1526,7 +1526,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.17/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 4302,
           "digest": "sha256:3fc1e258659b16089e6f2d46b1f5867144cd91b35b2e0af665c565e7bb969b98",
-          "download_count": 3
+          "download_count": 4
         },
         {
           "name": "MuseFilm-Paid-4.7.17-build82-universal.zip",
@@ -1603,7 +1603,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.16/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 3110,
           "digest": "sha256:29fa5e46d647aae1175fffc4949c20a50ce27de98f1dc30ab4337d0a5a3460b4",
-          "download_count": 1
+          "download_count": 3
         }
       ]
     },
@@ -1632,7 +1632,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.14/WINDOWS-PLATFORM-CONTRACT.md",
           "size": 3110,
           "digest": "sha256:29fa5e46d647aae1175fffc4949c20a50ce27de98f1dc30ab4337d0a5a3460b4",
-          "download_count": 3
+          "download_count": 5
         },
         {
           "name": "MuseFilm-Paid-4.7.14-build79-universal.dmg",
@@ -1648,7 +1648,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.14/SHA256SUMS-4.7.14.txt",
           "size": 399,
           "digest": "sha256:bd5384eaaee7f9b82cce596f5d4e9e8ba2fb0dc1d0e4ce121dd9ed2bc9fc5b87",
-          "download_count": 2
+          "download_count": 4
         },
         {
           "name": "release-4.7.14.json",
@@ -1693,7 +1693,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.12/SHA256SUMS-4.7.12.txt",
           "size": 486,
           "digest": "sha256:f4a5405b49ffa1d05b1f55332f3fd6f3a7f9684fbdea537ea36a034e7d76c5d7",
-          "download_count": 2
+          "download_count": 4
         },
         {
           "name": "release-4.7.12.json",
@@ -1799,7 +1799,7 @@
           "browser_download_url": "https://github.com/Quartzsyr/MuseFilm/releases/download/PAID-MAC4.7.7/SHA256SUMS-4.7.7.txt",
           "size": 216,
           "digest": "sha256:634c666ffbeb0d484bca3746cb1a616846922c98f3bc0198ba50ff88e23aa3e8",
-          "download_count": 2
+          "download_count": 4
         },
         {
           "name": "MuseFilm-Paid-4.7.7-build72-universal.dmg",
